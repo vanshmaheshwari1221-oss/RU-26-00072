@@ -1,7 +1,7 @@
 # Web Development Practicals
 
-**Name:** Vansh Kumar Maheshwari
-**ERP:** RU-26-00072
+**Name:** Vansh Kumar Maheshwari<br>
+**ERP:** RU-26-00072<br>
 **Course code:** RU-100-01-00002-V2
 
 | Folder | Practical |
