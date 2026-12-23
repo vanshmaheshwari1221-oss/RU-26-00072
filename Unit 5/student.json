@@ -1,6 +1,6 @@
 {
   "about": "I am a student learning web development.",
-  "education": ["[Current course, university, year]", "[Class 12: board, year]"],
+  "education": ["[Current course : Computer Science Engineering,university : Rungta International Skills University, year:2026-30]", "[Class 10: M.P. Board,year:2022-23]" ,"[Class 12: M.P. Board, year:2024-25]"],
   "skills": ["HTML", "CSS", "JavaScript", "Git and GitHub"],
   "email": "[your email]"
 }
